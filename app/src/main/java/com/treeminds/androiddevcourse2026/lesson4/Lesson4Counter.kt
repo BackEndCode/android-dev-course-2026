@@ -14,6 +14,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -39,6 +41,10 @@ import com.treeminds.androiddevcourse2026.ui.theme.Purple40
 @Composable
 fun CounterDemo() {
     var count by remember { mutableIntStateOf(0) }
+    var name by remember { mutableStateOf("Hello") }
+    var colors = remember { mutableListOf<String>() }
+    //val colorList = remember {mutableStateListOf("white", "black", "green", "yellow") }
+
 
     Card(
         modifier = Modifier.fillMaxWidth(),
@@ -52,7 +58,7 @@ fun CounterDemo() {
         ) {
             var counter = 0
             Text(
-                text = "Count: $count and the counter value is: $counter",
+                text = "Count: $count and the counter value is: $name color names $colors",
                 style = AppTextBodyStyle,
                 fontWeight = FontWeight.Bold
             )
@@ -75,6 +81,13 @@ fun CounterDemo() {
                 Button(onClick = {
                     count++
                     counter++
+                    name = "Hello"
+                    name += "Faiza"
+                    val colrs = listOf<String>("black", "blue", "white")
+                    colors.addAll(colrs)
+
+
+                   // colorList.addAll(listOf("white", "black", "green", "yellow"))
 
                 }) {
                     Text(text = "+")
