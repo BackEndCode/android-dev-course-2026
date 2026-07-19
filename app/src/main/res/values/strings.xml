@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Android dev course 2026</string>
+    <string name="welcome_message">Welcome to our app - Android dev course 2026</string>
+
+    <!-- Lesson 3 -->
+    <string name="lesson3_title">Lesson 3: Building Beautiful UI</string>
+    <string name="lesson3_subtitle">Scroll through each section to see alignment, spacing, images, text styling, cards, and a complete profile design.</string>
+    <string name="lesson3_section_alignment">1. Alignment &amp; Arrangement</string>
+    <string name="lesson3_section_spacing">2. Spacing</string>
+    <string name="lesson3_section_images">3. Images</string>
+    <string name="lesson3_section_text">4. Text Styling</string>
+    <string name="lesson3_section_cards">5. Cards</string>
+    <string name="lesson3_section_complete_ui">6. Complete UI from a Design</string>
+    <string name="lesson3_profile_photo">Profile photo of Alex Developer</string>
+    <string name="lesson3_profile_name">Alex Developer</string>
+    <string name="lesson3_profile_role">Android Instructor</string>
+    <string name="lesson3_profile_bio">Teaching students how to build polished Compose UIs with alignment, spacing, images, and cards.</string>
+    <string name="lesson3_stat_projects">Projects</string>
+    <string name="lesson3_stat_followers">Followers</string>
+    <string name="lesson3_stat_following">Following</string>
+    <string name="lesson3_follow_button">Follow</string>
+
+    <!-- Lesson 4 -->
+    <string name="lesson4_title">Lesson 4: Making UI Interactive</string>
+    <string name="lesson4_subtitle">State lets your UI react to taps. Try each demo — when state changes, Compose redraws the screen.</string>
+    <string name="lesson4_section_counter">1. Counter (remember + state)</string>
+    <string name="lesson4_section_show_hide">2. Show / Hide</string>
+    <string name="lesson4_section_like">3. Like Toggle</string>
+    <string name="lesson4_section_profile">4. Practice: Interactive Profile</string>
+    <string name="lesson4_profile_bio">Tap Follow — state updates the button and the follower count together.</string>
+    <string name="lesson4_following_button">Following</string>
+</resources>
