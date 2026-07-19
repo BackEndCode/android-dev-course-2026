@@ -46,14 +46,13 @@ fun CounterDemo() {
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
         Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp),
+            modifier = Modifier.fillMaxWidth().padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            var counter = 0
             Text(
-                text = "Count: $count",
+                text = "Count: $count and the counter value is: $counter",
                 style = AppTextBodyStyle,
                 fontWeight = FontWeight.Bold
             )
@@ -67,13 +66,23 @@ fun CounterDemo() {
             Row(
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Button(onClick = { count-- }) {
+                Button(onClick = {
+                    count--
+                    counter--
+                }) {
                     Text(text = "−")
                 }
-                Button(onClick = { count++ }) {
+                Button(onClick = {
+                    count++
+                    counter++
+
+                }) {
                     Text(text = "+")
                 }
-                Button(onClick = { count = 0 }) {
+                Button(onClick = {
+                    count = 0
+                    counter = 0
+                }) {
                     Text(text = "Reset")
                 }
             }
