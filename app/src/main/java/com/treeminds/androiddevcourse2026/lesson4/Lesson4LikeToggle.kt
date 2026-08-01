@@ -23,6 +23,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.treeminds.androiddevcourse2026.ui.theme.AndroidDevCourse2026Theme
+import com.treeminds.androiddevcourse2026.ui.theme.Pink40
+import com.treeminds.androiddevcourse2026.ui.theme.PurpleGrey80
 
 /**
  * Lesson 4.3 — Toggle that updates more than one piece of UI
@@ -76,7 +78,7 @@ fun LikeToggleDemo() {
                 onClick = {
                     if (isLiked) {
                         isLiked = false
-                        likeCount--
+                        likeCount -= 1
                     } else {
                         isLiked = true
                         likeCount++
@@ -84,10 +86,10 @@ fun LikeToggleDemo() {
                 },
                 colors = if (isLiked) {
                     ButtonDefaults.buttonColors(
-                        containerColor = MaterialTheme.colorScheme.secondary
+                        containerColor = Pink40
                     )
                 } else {
-                    ButtonDefaults.buttonColors()
+                    ButtonDefaults.buttonColors(contentColor = PurpleGrey80)
                 }
             ) {
                 Text(text = if (isLiked) "Liked" else "Like")

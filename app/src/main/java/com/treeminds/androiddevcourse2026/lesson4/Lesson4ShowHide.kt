@@ -27,13 +27,14 @@ import com.treeminds.androiddevcourse2026.ui.theme.AndroidDevCourse2026Theme
  * Boolean state is perfect for visibility toggles.
  * if (isVisible) { ... } only draws the UI when true.
  */
+// HOME WORK: https://www.figma.com/community/file/1505853580184938911/profile-card
 @Composable
 fun ShowHideDemo() {
-    var isVisible by remember { mutableStateOf(true) }
+    var shouldShow by remember { mutableStateOf(true) }
 
     Card(
         modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(8.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
         Column(
@@ -43,11 +44,11 @@ fun ShowHideDemo() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Button(onClick = { isVisible = !isVisible }) {
-                Text(text = if (isVisible) "Hide message" else "Show message")
+            Button(onClick = { shouldShow = !shouldShow }) {
+                Text(text = if (shouldShow) "Hide message" else "Show message")
             }
 
-            if (isVisible) {
+            if (shouldShow) {
                 Text(
                     text = "Hello! This Text only appears when isVisible is true.",
                     style = MaterialTheme.typography.bodyMedium,
