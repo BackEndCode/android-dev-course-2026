@@ -2,6 +2,13 @@
     <string name="app_name">Android dev course 2026</string>
     <string name="welcome_message">Welcome to our app - Android dev course 2026</string>
 
+    <!-- Home -->
+    <string name="home_title">Android Dev Course 2026</string>
+    <string name="home_subtitle">Tap a lesson to open its demos.</string>
+    <string name="home_lessons_title">Lessons</string>
+    <string name="home_back">Back</string>
+    <string name="home_lesson_number">Lesson %1$d</string>
+
     <!-- Lesson 3 -->
     <string name="lesson3_title">Lesson 3: Building Beautiful UI</string>
     <string name="lesson3_subtitle">Scroll through each section to see alignment, spacing, images, text styling, cards, and a complete profile design.</string>
@@ -29,4 +36,39 @@
     <string name="lesson4_section_profile">4. Practice: Interactive Profile</string>
     <string name="lesson4_profile_bio">Tap Follow — state updates the button and the follower count together.</string>
     <string name="lesson4_following_button">Following</string>
+
+    <!-- Lesson 5 -->
+    <string name="lesson5_title">Lesson 5: User Input</string>
+    <string name="lesson5_subtitle">Bind TextFields to state, validate input, and apply a form to update the UI.</string>
+    <string name="lesson5_section_basics">1. TextField basics</string>
+    <string name="lesson5_section_password">2. Password show / hide</string>
+    <string name="lesson5_section_validation">3. Simple validation</string>
+    <string name="lesson5_section_form">4. Practice: Edit profile form</string>
+    <string name="lesson5_label_name">Name</string>
+    <string name="lesson5_label_password">Password</string>
+    <string name="lesson5_label_email">Email</string>
+    <string name="lesson5_label_role">Role</string>
+    <string name="lesson5_hello_placeholder">Type a name to say hello…</string>
+    <string name="lesson5_hello_name">Hello, %1$s!</string>
+    <string name="lesson5_show">Show</string>
+    <string name="lesson5_hide">Hide</string>
+    <string name="lesson5_email_hint">Must include @</string>
+    <string name="lesson5_email_error">Enter a valid email with @</string>
+    <string name="lesson5_save">Save</string>
+    <string name="lesson5_saved_email">Saved: %1$s</string>
+    <string name="lesson5_name_required">Name cannot be blank</string>
+    <string name="lesson5_apply">Apply</string>
+
+    <!-- Lesson 6 -->
+    <string name="lesson6_title">Lesson 6: Lists with LazyColumn</string>
+    <string name="lesson6_subtitle">Build scrollable lists efficiently, reuse list items, and react to taps with state.</string>
+    <string name="lesson6_section_why">1. Why LazyColumn?</string>
+    <string name="lesson6_section_courses">2. Course list</string>
+    <string name="lesson6_section_selectable">3. Practice: Selectable list</string>
+    <string name="lesson6_why_title">Column vs LazyColumn</string>
+    <string name="lesson6_why_body">A Column with verticalScroll creates every child at once. LazyColumn only composes visible rows — use it for long lists of courses, students, or messages.</string>
+    <string name="lesson6_instructor">Instructor: %1$s</string>
+    <string name="lesson6_student_focus">Focus: %1$s</string>
+    <string name="lesson6_select_hint">Tap a student to see details here.</string>
+    <string name="lesson6_selected_detail">%1$s — focusing on %2$s</string>
 </resources>
