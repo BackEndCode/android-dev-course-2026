@@ -1,4 +1,4 @@
-package com.treeminds.androiddevcourse2026.ui.theme
+package com.treeminds.androiddevcourse2026.Areesha.AreeshaTheme
 
 import androidx.compose.ui.graphics.Color
 
