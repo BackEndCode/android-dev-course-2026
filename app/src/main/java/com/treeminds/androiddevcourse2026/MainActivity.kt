@@ -1,5 +1,6 @@
 package com.treeminds.androiddevcourse2026
 
+import com.treeminds.androiddevcourse2026.Areesha.ProfileCard
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -144,3 +145,4 @@ fun Lesson3ScreenPreview() {
         Lesson3Screen()
     }
 }
+
